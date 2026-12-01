@@ -25,6 +25,7 @@
     "typescript": "^5"
   },
   "overrides": {
-    "glob": "^14.0.7"
+    "glob": "^14.0.7",
+    "cross-spawn": "^7.1.0"
   }
 }
