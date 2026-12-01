@@ -25,6 +25,6 @@
     "typescript": "^5"
   },
   "overrides": {
-    "glob": "^14.0.3"
+    "glob": "^14.0.7"
   }
 }
